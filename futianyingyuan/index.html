@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>福天影院官网_福天影院官网影讯与购票_福天影院官网会员权益</title>
+<meta name="description" content="福天影院官网提供最新影讯、场次查询与在线购票，会员权益、福天影院官网影厅介绍、观影指南与影院资讯一站获取。">
+<meta name="keywords" content="福天影院官网,福天影院官网影讯,福天影院官网购票,福天影院官网会员">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="福天影院官网_福天影院官网影讯与购票_福天影院官网会员权益">
+<meta property="og:description" content="福天影院官网：影讯、场次、购票、会员权益与影厅介绍，一站式观影服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.futian-cinema.example/">
+<style>
+:root{
+  --brand:#123a6b;
+  --brand-2:#1f6fb2;
+  --accent:#e8a33d;
+  --accent-soft:#fdf3e0;
+  --ink:#1c2430;
+  --ink-2:#4a5566;
+  --line:#dde4ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#1e8e6a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,58,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(18,58,107,.28);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d2c53 0%,#123a6b 45%,#1f6fb2 100%);
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2.6rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,163,61,.35),transparent 45%),
+             radial-gradient(circle at 12% 85%,rgba(31,111,178,.5),transparent 50%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.75rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#dbe7f7;margin:0 0 1.4rem;max-width:46em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1.5px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#2a1c04}
+.btn-primary:hover{background:#f2b45a;transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,163,61,.4);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.15);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div{font-size:.9rem;color:#c9dbf1}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:.2rem 0 .8rem;color:var(--accent)}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.hero-card li{
+  display:flex;justify-content:space-between;gap:.8rem;font-size:.92rem;color:#e6f0fb;
+  border-bottom:1px dashed rgba(255,255,255,.18);padding-bottom:.55rem;
+}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card span{color:#a9c3e3;font-size:.82rem;white-space:nowrap}
+
+/* Section */
+.section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:2px;color:var(--brand-2);
+  background:var(--accent-soft);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .6rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-2)}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;
+  box-shadow:var(--shadow);
+}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.92rem;
+  min-width:min(220px,60vw);background:#f8fafd;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);background:#fff}
+.hint{font-size:.86rem;color:var(--ink-2);margin:.2rem 0 1rem}
+.hint b{color:var(--brand)}
+
+/* Movie cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 14px 32px rgba(18,58,107,.16);border-color:#c6d6ea}
+.card .thumb{position:relative;aspect-ratio:16/10;background:#dfe8f4;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(18,58,107,.9);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.score{
+  position:absolute;bottom:.55rem;right:.6rem;background:rgba(232,163,61,.95);color:#2a1c04;
+  font-size:.8rem;font-weight:800;padding:.15rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.4}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta-row{font-size:.83rem;color:#6b7a8d;display:flex;gap:.7rem;flex-wrap:wrap}
+.card-foot{margin-top:auto;padding-top:.6rem;display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.32rem .8rem;font-size:.84rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#ffe9ea;border-color:#f3a8ae;color:#c0303a}
+.mini-btn.faved{background:var(--accent-soft);border-color:#e9c384;color:#96651a}
+.buy{margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.35rem .9rem;font-size:.84rem;font-weight:700;cursor:pointer;transition:.2s}
+.buy:hover{background:var(--brand-2)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.5rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Halls */
+.hall-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.hall{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.hall:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.hall h3{margin:.1rem 0 .5rem;font-size:1.05rem;color:var(--brand)}
+.hall p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.hall .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent);margin-right:.45rem}
+
+/* Info blocks */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.article-flow h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin:0 0 .8rem}
+.article-flow h3{font-size:1.05rem;margin:1.4rem 0 .45rem;color:var(--brand)}
+.article-flow p{margin:0 0 .9rem;color:var(--ink-2)}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);
+}
+.panel h3{margin:.1rem 0 .8rem;font-size:1.05rem}
+.panel ol,.panel ul{margin:0;padding-left:1.2rem;color:var(--ink-2);font-size:.94rem}
+.panel li{margin-bottom:.5rem}
+.notice{
+  background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:10px;
+  padding:.85rem 1rem;font-size:.9rem;color:#6d4a12;margin-top:1rem;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;transition:box-shadow .2s;
+}
+details[open]{box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;padding:.8rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);text-align:center;
+  box-shadow:0 16px 40px rgba(18,58,107,.24);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.85rem)}
+.cta p{margin:0 auto 1.3rem;max-width:44em;color:#dbe7f7}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* Footer */
+.site-footer{background:#0f2540;color:#b9c9dd;padding:clamp(1.8rem,4vw,2.8rem) 0 1.2rem;margin-top:clamp(1.5rem,4vw,2.5rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;margin:0 0 .4rem;color:#b9c9dd}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#d6e4f5}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85rem;color:#8fa6c0;
+}
+
+/* Toast & back-top */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:rgba(18,58,107,.95);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(18,58,107,.35);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{width:100%;margin-left:0;display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0}
+  .site-nav a{padding:.55rem .9rem;border-radius:10px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .filter-bar{padding:.7rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo" aria-label="福天影院官网">
+      <span class="logo-mark" aria-hidden="true">福</span>
+      <span>福天影院官网</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="站点主导航">
+      <ul>
+        <li><a href="#movies" class="active">正在热映</a></li>
+        <li><a href="#halls">影厅介绍</a></li>
+        <li><a href="#news">影讯动态</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">到店与联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">福天影院官网：<em>把每一场电影</em>都放映得恰到好处</h1>
+        <p>这里是福天影院官网的官方信息发布窗口。你可以在这里查看最新排片、了解福天影院官网购票流程、查阅会员权益与影厅设备说明，也能随时获取观影须知、退改签规则和影院活动资讯。福天影院官网坚持把清晰的信息、稳定的排片与舒适的观影体验放在第一位。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#movies">查看今日排片</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8 个</strong>特色影厅</div>
+          <div><strong>4K 激光</strong>全厅放映</div>
+          <div><strong>60+ 部</strong>年度热映新片</div>
+          <div><strong>每日 9:30</strong>开启当日预售</div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="福天影院官网今日场次速览">
+        <h2>今日推荐场次</h2>
+        <ul>
+          <li><span>《长街的风》2D 普通厅</span><span>10:40</span></li>
+          <li><span>《云海之上》IMAX 巨幕</span><span>14:15</span></li>
+          <li><span>《第七码头》杜比全景声</span><span>16:30</span></li>
+          <li><span>《星轨修复计划》3D 激光</span><span>19:05</span></li>
+          <li><span>《小城邮差》亲子厅</span><span>21:20</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="movies" aria-labelledby="moviesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">热映推荐</span>
+        <h2 id="moviesTitle">福天影院官网正在热映与预售影片</h2>
+        <p>覆盖剧情、科幻、动画、悬疑与剧情纪录等类型。点击标签筛选，或使用搜索框按片名、类型、影厅快速定位目标影片，片单信息随排片调整更新。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影片筛选">
+        <button class="tag on" data-cat="all">全部</button>
+        <button class="tag" data-cat="剧情">剧情</button>
+        <button class="tag" data-cat="科幻">科幻</button>
+        <button class="tag" data-cat="动画">动画</button>
+        <button class="tag" data-cat="悬疑">悬疑</button>
+        <button class="tag" data-cat="纪录片">纪录片</button>
+        <div class="search-box">
+          <input type="search" id="movieSearch" placeholder="搜索片名或类型…" aria-label="搜索影片">
+        </div>
+      </div>
+      <p class="hint" id="movieHint">当前显示全部影片，共 <b id="movieCount">8</b> 部。</p>
+
+      <div class="grid" id="movieGrid">
+        <article class="card" data-cat="剧情" data-title="长街的风 剧情 家庭">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="福天影院官网热映影片《长街的风》剧照，老城街道上的黄昏光影" loading="lazy">
+            <span class="badge">正在热映</span><span class="score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>长街的风</h3>
+            <p>一部关于旧城改造与家庭记忆的温情剧情片，缓慢的镜头与克制的表演构成福天影院官网观众评价最高的场次之一。</p>
+            <div class="meta-row"><span>剧情 / 家庭</span><span>118 分钟</span><span>2D 普通厅</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="128">♡ 128</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="buy">查看场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻" data-title="云海之上 科幻 冒险">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="福天影院官网巨幕厅放映的科幻影片《云海之上》画面，云层之上的飞行器" loading="lazy">
+            <span class="badge">IMAX 巨幕</span><span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>云海之上</h3>
+            <p>高空救援题材科幻冒险，巨幕与高帧率版本在福天影院官网同步开放预售，建议提前十五分钟入场就座。</p>
+            <div class="meta-row"><span>科幻 / 冒险</span><span>142 分钟</span><span>IMAX 巨幕厅</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="241">♡ 241</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="buy">查看场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七码头 悬疑 犯罪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="福天影院官网悬疑影片《第七码头》剧照，夜晚港口与灯光倒影" loading="lazy">
+            <span class="badge">杜比全景声</span><span class="score">8.3</span>
+          </div>
+          <div class="card-body">
+            <h3>第七码头</h3>
+            <p>港口连环失踪案的追查过程被压缩在一夜之间，声音设计出色，福天影院官网推荐选择全景声影厅体验。</p>
+            <div class="meta-row"><span>悬疑 / 犯罪</span><span>126 分钟</span><span>杜比全景声厅</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="96">♡ 96</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="buy">查看场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-title="小城邮差 动画 亲子">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="福天影院官网亲子厅放映的动画影片《小城邮差》，手绘风格小镇画面" loading="lazy">
+            <span class="badge">亲子厅</span><span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>小城邮差</h3>
+            <p>适合家庭观众共同观看的手绘动画，福天影院官网亲子厅配备柔和照明与低音量场次，方便儿童观众。</p>
+            <div class="meta-row"><span>动画 / 亲子</span><span>96 分钟</span><span>亲子厅</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="173">♡ 173</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="buy">查看场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻" data-title="星轨修复计划 科幻 剧情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="福天影院官网3D激光厅上映的《星轨修复计划》太空画面" loading="lazy">
+            <span class="badge">3D 激光</span><span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨修复计划</h3>
+            <p>工程师团队修复失联卫星的硬核科幻剧情，3D 激光厅亮度稳定，长时间观影不易疲劳。</p>
+            <div class="meta-row"><span>科幻 / 剧情</span><span>134 分钟</span><span>3D 激光厅</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="205">♡ 205</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="buy">查看场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-title="山与河的手工 纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="福天影院官网纪录片《山与河的手工》拍摄的山区手艺人工作场景" loading="lazy">
+            <span class="badge">限时放映</span><span class="score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>山与河的手工</h3>
+            <p>记录三地传统手工艺人的日常劳作与传承选择，福天影院官网每周三、周六各安排一场专题放映。</p>
+            <div class="meta-row"><span>纪录片</span><span>108 分钟</span><span>艺术厅</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="88">♡ 88</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="buy">查看场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-title="雨季便利店 剧情 都市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="福天影院官网影片《雨季便利店》剧照，雨夜街角便利店的暖色灯光" loading="lazy">
+            <span class="badge">点映中</span><span class="score">8.1</span>
+          </div>
+          <div class="card-body">
+            <h3>雨季便利店</h3>
+            <p>都市小人物群像，六组人物在雨季相遇。点映场次赠送限量书签，数量有限，福天影院官网会员优先。</p>
+            <div class="meta-row"><span>剧情 / 都市</span><span>112 分钟</span><span>2D 普通厅</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="61">♡ 61</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="buy">查看场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="回声测试 悬疑 心理">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="福天影院官网悬疑片《回声测试》剧照，声学实验室中的耳机与调音设备" loading="lazy">
+            <span class="badge">午夜场</span><span class="score">7.9</span>
+          </div>
+          <div class="card-body">
+            <h3>回声测试</h3>
+            <p>一场声学实验引发的心理悬疑，福天影院官网独家安排午夜场，适合偏好密闭氛围的观众。</p>
+            <div class="meta-row"><span>悬疑 / 心理</span><span>104 分钟</span><span>杜比全景声厅</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like" data-count="54">♡ 54</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="buy">查看场次</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有匹配的影片，请更换关键词或点击“全部”查看清单。</div>
+    </div>
+  </section>
+
+  <section class="section alt" id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">影厅与设备</span>
+        <h2 id="hallsTitle">福天影院官网影厅配置说明</h2>
+        <p>不同影厅适配不同影片与观影需求。下面按银幕、声音、座椅与适合片型四个维度说明，帮助你在福天影院官网选到更合适的座位与场次。</p>
+      </div>
+      <div class="hall-grid">
+        <div class="hall">
+          <h3><span class="dot" aria-hidden="true"></span>IMAX 巨幕厅</h3>
+          <p>22 米宽曲面银幕，4K 激光放映与 12 声道环绕。适合动作、科幻与风光类大片，推荐 6 至 9 排中区座位。</p>
+        </div>
+        <div class="hall">
+          <h3><span class="dot" aria-hidden="true"></span>杜比全景声厅</h3>
+          <p>顶置声道与侧环绕联合布置，低频表现扎实。悬疑、惊悚与音乐类影片在此厅的细节还原更充分。</p>
+        </div>
+        <div class="hall">
+          <h3><span class="dot" aria-hidden="true"></span>3D 激光厅</h3>
+          <p>高亮度激光光源，配合偏振 3D 眼镜，长时间观看不易发暗。购票时可备注是否需要儿童尺寸眼镜。</p>
+        </div>
+        <div class="hall">
+          <h3><span class="dot" aria-hidden="true"></span>亲子厅</h3>
+          <p>柔和阶梯照明、较低开场音量，座椅间距加宽。福天影院官网亲子厅安排适合家庭观众的场次时段。</p>
+        </div>
+        <div class="hall">
+          <h3><span class="dot" aria-hidden="true"></span>艺术厅</h3>
+          <p>120 座小型厅，银幕比例接近原始画幅，适合纪录片、修复经典与影展作品放映，隔场清洁时间更长。</p>
+        </div>
+        <div class="hall">
+          <h3><span class="dot" aria-hidden="true"></span>普通 2D 厅</h3>
+          <p>标准放映配置，票价友好，场次密度最高。适合剧情片与日常观影，工作日白天时段票价更低。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap two-col">
+      <div class="article-flow">
+        <span class="kicker">影讯动态</span>
+        <h2 id="newsTitle">福天影院官网近期资讯与排片说明</h2>
+        <p>福天影院官网的排片以周为单位更新，每周四下午发布下一周的场次安排。工作日白天场、周末黄金场与夜间场在价格与时长上略有差别，观众在购票前可先在影讯页面确认场次时间、影厅类型与片长，再决定座位区域。若遇临时调整，福天影院官网会第一时间在影讯动态栏目发布说明。</p>
+
+        <h3>年末观影季：会员日与场次加开</h3>
+        <p>十二月气温走低，室内观影需求上升。福天影院官网在每周二会员日增加热门影片的晚场数量，并在周末加开早场，缓解黄金时段座位紧张。会员日在窗口与线上渠道均可使用，部分特惠场次需提前一天预订。观众若想锁定连续的座位，建议在预售开启当天完成选座。</p>
+
+        <h3>修复版经典片专题放映</h3>
+        <p>艺术厅每月安排一组经典影片修复版专题放映，从 2K 修复到 4K 扫描版本，福天影院官网会随场次公布放映格式与修复说明。专题放映通常搭配映后交流，时长约二十分钟，名额有限，需在购票时勾选是否参加。</p>
+
+        <h3>退改签与错峰观影提示</h3>
+        <p>开场前 30 分钟以上可申请退票或改签一次，节假日与特殊放映场次按票面规则执行。周末 19 点至 21 点为客流高峰，取票与检票时间会明显变长，福天影院官网建议提前 20 分钟到店，尤其是需要现场取纸质票或补购爆米花套餐的观众。</p>
+
+        <h3>停车与交通衔接</h3>
+        <p>影院所在楼层地下车库提供免费停车时长，凭当日电影票在前台核验即可。地铁出口步行约 6 分钟，晚间末场散场后仍可衔接末班公交。福天影院官网在“到店与联系”板块提供详细路线图与营业时间。</p>
+      </div>
+
+      <aside class="panel" aria-label="福天影院官网会员权益">
+        <h3>福天影院官网会员权益速览</h3>
+        <ol>
+          <li>购票积分累积，每 10 元累计 1 积分，积分可兑换小食或抵扣票价。</li>
+          <li>会员日全场影片享受折扣，部分场次可提前三小时选座。</li>
+          <li>生日当月赠送观影券一张，需在有效期内使用。</li>
+          <li>优先参与点映场与映后交流活动报名。</li>
+          <li>线上改签手续费减免，退票流程更简洁。</li>
+        </ol>
+        <div class="notice">会员卡仅限本人使用，转借可能影响积分与活动资格。具体权益以福天影院官网实时公布为准。</div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section alt" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap two-col">
+      <div class="article-flow">
+        <span class="kicker">观影指南</span>
+        <h2 id="guideTitle">福天影院官网观影流程与注意事项</h2>
+        <p>第一次来到福天影院官网线下门店的观众，可以按照下面的步骤完成从选片到入场的全过程。整个流程控制在十分钟左右，若携带儿童或需要无障碍协助，可提前致电前台说明。</p>
+
+        <h3>第一步：查场次与选座</h3>
+        <p>在福天影院官网影讯页确认影片、影厅与开场时间，选择座位时留意银幕方向与过道位置。中间区域视野均衡，靠后区域适合需要注意字幕阅读的观众，亲子厅靠过道座位更方便进出。</p>
+
+        <h3>第二步：取票与检票</h3>
+        <p>凭二维码在自助取票机或前台取票，影片开场前十五分钟开始检票。开演后迟到观众请从侧门安静入场，避免使用闪光灯与手电反复照明。</p>
+
+        <h3>第三步：观影礼仪</h3>
+        <p>厅内请将手机调至静音，通话请移步厅外。儿童观众请家长照看，避免踢踏前排座椅。零食请使用影院提供的外包装，离场时请带走垃圾。</p>
+
+        <h3>无障碍与特殊需求</h3>
+        <p>影院设有无障碍通道与专用座位，轮椅观众可在购票时选择对应区域，工作人员会协助就座。听障观众可借用字幕辅助设备，视障观众可申请口述影像场次提醒。</p>
+      </div>
+
+      <aside class="panel" aria-label="福天影院官网到店信息">
+        <h3>到店与开放时间</h3>
+        <ul>
+          <li>营业时间：每日 09:30 至次日 01:00。</li>
+          <li>首场放映：10:00 起，末场结束后清场。</li>
+          <li>前台服务：取票、改签、会员办卡与咨询。</li>
+          <li>停车核验：地下车库凭票免费停放 3 小时。</li>
+          <li>交通方式：地铁 4 号线影城站 B 口步行 6 分钟。</li>
+        </ul>
+        <div class="notice">电话与地址信息可在页脚联系区域查看，节假日营业时间若有调整，会提前一天在福天影院官网公告。</div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">福天影院官网使用与观影常见问答</h2>
+        <p>以下问题按观众在福天影院官网反馈频率排序，点击标题即可展开查看说明。若仍有疑问，可通过页脚联系方式与前台沟通。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>福天影院官网如何查询最新排片？</summary>
+          <p>进入福天影院官网的“正在热映”板块，可按类型标签或输入片名筛选。每周四下午更新下一周排片，临时加开场次会同步在影讯动态中说明。</p>
+        </details>
+        <details>
+          <summary>购票后可以退票或改签吗？</summary>
+          <p>开场前 30 分钟以上可申请退票或改签一次。会员用户可享受改签手续费减免。特殊放映场次以票面规则为准。</p>
+        </details>
+        <details>
+          <summary>儿童观影是否有年龄限制？</summary>
+          <p>亲子厅场次不限年龄，其他影厅建议六岁以上儿童观看普通场次。一米二以下儿童可购买儿童票，座位与成人同价区域一致。</p>
+        </details>
+        <details>
+          <summary>如何选择更适合的影厅和座位？</summary>
+          <p>动作与科幻影片优先选择 IMAX 巨幕厅，悬疑与音乐类选择杜比全景声厅，家庭观影选择亲子厅。座位建议选在银幕水平中心线附近。</p>
+        </details>
+        <details>
+          <summary>影院内可以携带外带食品吗？</summary>
+          <p>可以携带气味较轻的包装食品与饮品，请勿携带带壳、气味浓烈或需要明火加热的食品。厅内垃圾请在散场时一并带走。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="contactTitle">欢迎走进福天影院官网的每一次放映</h2>
+        <p>想了解福天影院官网购票优惠、团体包场或企业观影活动？可通过前台电话与线上客服咨询，我们会按场次空闲情况给出具体方案。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" id="copyBtn" style="border-color:rgba(255,255,255,.75)">复制链接</button>
+          <a class="btn btn-ghost" href="#movies" style="border-color:rgba(255,255,255,.75)">返回排片</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footerContact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>福天影院官网</h3>
+        <p>福天影院官网是福天影院的官方信息平台，提供影讯发布、场次查询、会员权益说明与观影指南。页面内容随排片调整持续更新。</p>
+        <p>地址：影城路 1 号福天影城 5 层。前台电话：400-000-0000（示例）。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#movies">正在热映与预售</a></li>
+          <li><a href="#halls">影厅与设备说明</a></li>
+          <li><a href="#news">影讯动态</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务与提示</h3>
+        <ul>
+          <li>营业时间：每日 09:30—01:00</li>
+          <li>停车：凭票免费 3 小时</li>
+          <li>交通：地铁 4 号线影城站 B 口</li>
+          <li>退改签：开场前 30 分钟以上</li>
+          <li>无障碍：专用通道与座位</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 福天影院官网 版权所有</span>
+      <span>福天影院官网 · 影讯查询 · 会员权益 · 观影指南</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"福天影院官网",
+  "alternateName":"福天影院",
+  "description":"福天影院官网提供最新影讯、场次查询、在线购票说明、会员权益与观影指南等信息服务。",
+  "url":"https://www.futian-cinema.example/",
+  "telephone":"400-000-0000",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"影城路 1 号福天影城 5 层",
+    "addressLocality":"影城",
+    "addressCountry":"CN"
+  },
+  "openingHours":"Mo-Su 09:30-01:00",
+  "numberOfRooms":8,
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"IMAX 巨幕厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"杜比全景声厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"3D 激光厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"亲子厅","value":true}
+  ]
+}
+</script>
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 导航';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  // 当前导航高亮
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function activate(){
+    var pos=window.scrollY+120, cur=sections[0];
+    sections.forEach(function(s){ if(s.offsetTop<=pos) cur=s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', cur && a.getAttribute('href')==='#'+cur.id);
+    });
+  }
+  window.addEventListener('scroll',activate,{passive:true});
+  activate();
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 影片筛选与搜索
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var tags=Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var searchInput=document.getElementById('movieSearch');
+  var hint=document.getElementById('movieHint');
+  var countEl=document.getElementById('movieCount');
+  var emptyState=document.getElementById('emptyState');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=card.getAttribute('data-title').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=!kw||title.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      card.hidden=!show;
+      if(show) visible++;
+    });
+    countEl.textContent=visible;
+    emptyState.hidden=visible!==0;
+    var label=currentCat==='all'?'全部影片':currentCat+'类影片';
+    hint.innerHTML='当前筛选：<b>'+label+'</b>，匹配 <b>'+visible+'</b> 部影片。';
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click',function(){
+      tags.forEach(function(t){t.classList.remove('on');});
+      tag.classList.add('on');
+      currentCat=tag.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      if(liked){
+        btn.textContent='♥ '+(base+1);
+        showToast('已为这部影片点赞，感谢你的推荐');
+      }else{
+        btn.textContent='♡ '+base;
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入福天影院官网收藏夹':'已取消收藏');
+    });
+  });
+
+  // 查看场次
+  document.querySelectorAll('.buy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title=btn.closest('.card').querySelector('h3').textContent;
+      showToast('《'+title+'》今日场次已同步到影讯列表');
+    });
+  });
+
+  // 分享与复制
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('已复制福天影院官网页面链接，可粘贴分享');
+      copyLink();
+    }
+  });
+  function copyLink(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).catch(function(){});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url; document.body.appendChild(ta); ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    copyLink();
+    showToast('链接已复制到剪贴板');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
